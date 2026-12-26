@@ -19,3 +19,11 @@ task_id,job_id,stream,stashID
 18,u-ee806,apm.pp,34098,Lumped_N
 19,u-ee806,apm.pp,50062,trop_mask
 20,u-ee806,apm.pp,50063,airmas_atm
+21,u-ee806,apm.pp,50173,NO2_dry_dep
+22,u-ee806,apm.pp,50174,HNO3_dry_dep
+23,u-ee806,apm.pp,50179,PAN_dry_dep
+24,u-ee806,apm.pp,50187,NO3_dry_dep
+25,u-ee806,apm.pp,50188,N2O5_dry_dep
+26,u-ee806,apm.pp,50189,HO2NO2_wet_dep
+27,u-ee806,apm.pp,50190,HNO3_wet_dep
+28,u-ee806,apm.pp,50218,NAT_mmr
