@@ -201,3 +201,4 @@ Copies use `rsync --archive --partial`, which preserves metadata, includes hidde
 
 - The driver requires Bash, Python 3 with PyYAML, and (for batch mode) Slurm's `sbatch` command. It resolves repository scripts and workflow logs from its own location, while data directories remain configured in `config.yaml`.
 - Conversion is intentionally fanned out to one SLURM job per pp file, which allows independent resources and failure reporting but can produce many jobs and log files. If this becomes a scheduling or bookkeeping problem, conversion could be grouped into fewer jobs.
+- If error when running `driver_extract_pp_convert.sh` is `ERROR: No processing queue row for array task NN` when NN is the last row, make sure there is a trailing empty line in the .csv file
